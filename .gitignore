@@ -1,0 +1,58 @@
+# Project data and generated document artifacts
+data/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Secrets and private keys
+secrets/
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.der
+*.crt
+*.cer
+credentials*.json
+service-account*.json
+config/secrets.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs and runtime output
+*.log
+logs/
+tmp/
+temp/
+
+# Python packaging and build outputs
+build/
+dist/
+*.egg-info/
+.eggs/

@@ -1,4 +1,5 @@
 #core
 langchain
 langchain-core
+pymupdf
 
